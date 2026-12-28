@@ -5,38 +5,40 @@
 <p align="center">
   <a href="https://yash-portfolio-phi-neon.vercel.app/">Portfolio</a> |
   <a href="https://www.linkedin.com/in/yash-kalbhor-419454297/">LinkedIn</a> |
-  <a href="mailto:yashkalbhor1300@gmail.com">Email</a>
+  <a href="mailto:yashkalbhor1300@gmail.com">Email</a> |
+  <a href="https://github.com/yashkalbhor1300">GitHub</a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech Computer Science & Engineering (AI & Analytics), MIT ADT University.
-- 💻 Interested in Python Development, AI Engineering, and Backend Development.
-- 🤖 Exploring Generative AI, LLMs, RAG, LangChain, LangGraph, and Agentic AI.
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (Artificial Intelligence & Analytics) at MIT ADT University.
+- 💻 Interested in Python Development, AI Engineering, Backend Development, and Full-Stack Development.
+- 🤖 Exploring Generative AI, Large Language Models (LLMs), RAG, LangChain, LangGraph, and Agentic AI.
 - 🚀 Building practical AI-powered applications and software solutions.
 - 📍 Pune, Maharashtra, India.
 
 ## 🛠️ Technologies & Tools
 
-- **Languages:** Python, Java, JavaScript, SQL
-- **AI/ML:** Machine Learning, TensorFlow, OpenCV, Scikit-learn
-- **Generative AI:** LangChain, LangGraph, Groq, LLMs, RAG
+- **Programming Languages:** Python, Java, JavaScript, SQL
+- **AI & Machine Learning:** Machine Learning, TensorFlow, OpenCV, Scikit-learn
+- **Generative AI:** LLMs, LangChain, LangGraph, Groq, RAG, Prompt Engineering
 - **Web & Backend:** React, HTML, CSS, Node.js, FastAPI, Streamlit, REST APIs
 - **Databases:** MySQL, Supabase, SQLite
 - **Tools:** Git, GitHub
 
 ## 🚀 Featured Projects
 
-| Project | Description | Live Demo |
+| Project | Description | Links |
 |---|---|---|
-| [RoleMind AI](https://github.com/yashkalbhor1300/RoleMind-AI) | Agentic AI Chatbot Platform | [Live App](https://rolemind-ai.streamlit.app/) |
-| [SnapClass AI](https://github.com/yashkalbhor1300/SnapClass-AI-Attendance) | Face Recognition Attendance Management System | [Live App](https://snapclass-student-attendance.streamlit.app/) |
-| [Library Fine Agent](https://github.com/yashkalbhor1300/library-fine-agent) | RAG-powered Multi-Agent System | — |
-| [GymSense AI](https://github.com/yashkalbhor1300/GymSense-AI) | AI-powered Personal Gym Coach | [Live App](https://gymsense-ai-ceta7wzsgioehblpqwnqjw.streamlit.app/) |
-| [AI Travel Planner](https://github.com/yashkalbhor1300/Agentic-AI-Travel-Planner) | AI-powered Travel Planning Application | [Live App](https://agentic-ai-travel-planner-yash.streamlit.app/) |
-| [Medicine Information Lookup](https://github.com/yashkalbhor1300/Medicine-Information-Lookup) | Medicine Information Search Application | [Live App](https://medicine-information-lookup-naozmchstak4u9zjdtvzpo.streamlit.app/) |
+| **RoleMind AI** | Agentic AI chatbot platform with conversational memory and tool integration. | [GitHub](https://github.com/yashkalbhor1300/RoleMind-AI) · [Live Demo](https://rolemind-ai.streamlit.app/) |
+| **SnapClass AI** | Face-recognition-based attendance management system with student and teacher workflows. | [GitHub](https://github.com/yashkalbhor1300/SnapClass-AI-Attendance) · [Live Demo](https://snapclass-student-attendance.streamlit.app/) |
+| **GymSense AI** | AI-powered personal gym coach using computer vision and pose estimation. | [GitHub](https://github.com/yashkalbhor1300/GymSense-AI) · [Live Demo](https://gymsense-ai-ceta7wzsgioehblpqwnqjw.streamlit.app/) |
+| **AI Travel Planner** | AI-powered application for personalized travel planning. | [GitHub](https://github.com/yashkalbhor1300/Agentic-AI-Travel-Planner) · [Live Demo](https://agentic-ai-travel-planner-yash.streamlit.app/) |
+| **Medicine Information Lookup** | Application for searching and exploring medicine information. | [GitHub](https://github.com/yashkalbhor1300/Medicine-Information-Lookup) · [Live Demo](https://medicine-information-lookup-naozmchstak4u9zjdtvzpo.streamlit.app/) |
+| **Plant Disease Detection** | Machine learning project for identifying plant diseases. | [GitHub Profile](https://github.com/yashkalbhor1300) |
+| **CreditWise AI** | AI-based credit assessment project using the Gemini API. | [GitHub Profile](https://github.com/yashkalbhor1300) |
 
 ## 🏆 Achievements
 
@@ -61,10 +63,12 @@
 
 ## 🤝 Connect With Me
 
-- **LinkedIn:** [Yash Kalbhor](https://www.linkedin.com/in/yash-kalbhor-419454297/)
-- **Portfolio:** [Personal Portfolio](https://yash-portfolio-phi-neon.vercel.app/)
-- **GitHub:** [yashkalbhor1300](https://github.com/yashkalbhor1300)
-- **Email:** [yashkalbhor1300@gmail.com](mailto:yashkalbhor1300@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/yash-kalbhor-419454297/">LinkedIn</a> |
+  <a href="https://yash-portfolio-phi-neon.vercel.app/">Portfolio</a> |
+  <a href="https://github.com/yashkalbhor1300">GitHub</a> |
+  <a href="mailto:yashkalbhor1300@gmail.com">Email</a>
+</p>
 
 <p align="center">
   <i>"Building intelligent solutions, one project at a time."</i>
